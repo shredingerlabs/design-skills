@@ -1,6 +1,6 @@
 ---
 name: artifact-designer
-description: Design HTML artifacts meant to be looked at: landing pages, slide decks, clickable prototypes, motion pieces, posters, wireframes. Use when asked to design, mock up, prototype, wireframe, or storyboard — "make a deck", "design a landing page", "prototype this flow", "launch video for <product>", "turn this screenshot into a mockup", "I don't know what style, show me options". The deliverable is a self-contained HTML file, not production code.
+description: Design HTML artifacts meant to be looked at landing pages, slide decks, clickable prototypes, motion pieces, posters, wireframes. Use when asked to design, mock up, prototype, wireframe, or storyboard — "make a deck", "design a landing page", "prototype this flow", "launch video for <product>", "turn this screenshot into a mockup", "I don't know what style, show me options". The deliverable is a self-contained HTML file, not production code.
 ---
 
 # AI Design
